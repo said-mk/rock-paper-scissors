@@ -26,3 +26,24 @@ function getHumanChoice(){
 let humanScore = 0;
 let computerScore = 0;
 
+function playRound(humanChoice, computerChoice){
+    
+    // win condition: rock beats scissors, scissors beats paper, and paper beats rock.
+    // Win conditioned around human;
+    if (humanChoice === "rock" && computerChoice === "scissors"){
+        console.log(`You win! ${humanChoice} beats ${computerChoice}`)
+        humanScore += 1;
+    } else if (humanChoice === "scissors" && computerChoice === "paper"){
+        console.log(`You win! ${humanChoice} beats ${computerChoice}`)
+        humanScore += 1;
+    } else if (humanChoice === "paper" && computerChoice === "rock"){
+        console.log(`You win! ${humanChoice} beats ${computerChoice}`)
+        humanScore += 1;
+    } else if (humanChoice === computerChoice){
+        console.log("it's tie!")
+
+    } else {
+        console.log(`You lose! ${computerChoice} beats ${humanChoice}`)
+        computerScore += 1;
+    }
+}
