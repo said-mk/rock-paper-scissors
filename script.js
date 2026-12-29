@@ -5,13 +5,21 @@ function getComputerChoice(){
     let computerChoice = "";
 
     if (choiceInt < 4){
-        computerChoice = "Rock";
+        computerChoice = "rock";
         
     }else if (choiceInt >= 4 && choiceInt < 7){
-        computerChoice = "Paper"
+        computerChoice = "paper"
     }else if (choiceInt >= 7){
-        computerChoice ="Scissors";
+        computerChoice ="scissors";
     }
 
     return computerChoice;
 }
+
+function getHumanChoice(){
+    let humanChoice = "";
+    humanChoice = prompt("Enter your choice");
+    humanChoice = humanChoice.toLowerCase();
+    return humanChoice;
+}
+
