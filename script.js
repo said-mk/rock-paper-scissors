@@ -1,4 +1,6 @@
-//  Rock Paper Scissors
+//  Rock Paper Scissors;
+// This is an odin project first javascript ;
+// The structure and design was given by `The Odin Project` I did slight modification though;
 
 function getComputerChoice(){
     let choiceInt = Math.floor(Math.random()* 10); // get a number between 0(inclusive) 10(exclusive)
@@ -52,7 +54,7 @@ function playGame(){
 
     
     let roundNo = 0;
-
+    // play game while number of Round is less than 5;
     function game(){
         const humanChoice = getHumanChoice();
         const computerChoice = getComputerChoice();
@@ -65,7 +67,9 @@ function playGame(){
 
     }
 
-    game()
+    game() // play game
+
+    // Declare winner
 
     if (humanScore > computerScore){
         console.log(`You won the game! ${humanScore} to ${computerScore}`);
