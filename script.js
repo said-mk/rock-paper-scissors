@@ -47,3 +47,31 @@ function playRound(humanChoice, computerChoice){
         computerScore += 1;
     }
 }
+
+function playGame(){
+
+    
+    let roundNo = 0;
+
+    function game(){
+        const humanChoice = getHumanChoice();
+        const computerChoice = getComputerChoice();
+        
+        playRound(humanChoice, computerChoice);
+        roundNo +=1;
+        if (roundNo < 5){
+            game();
+        }
+
+    }
+
+    game()
+
+    if (humanScore > computerScore){
+        console.log(`You won the game! ${humanScore} to ${computerScore}`);
+    } else if (humanScore < computerScore) {
+        console.log(`You lose the game! ${computerScore} to ${humanScore}`)
+    } else{
+        console.log(`its a tie! ${computerScore} to ${humanScore}`)
+    }
+}
